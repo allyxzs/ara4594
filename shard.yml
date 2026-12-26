@@ -1,0 +1,10 @@
+name: ara4594
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Miniatures & Painting Curator — miniatures & painting curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4594, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4594:
+    main: src/main.cr
